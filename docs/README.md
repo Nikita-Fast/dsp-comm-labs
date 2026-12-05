@@ -24,6 +24,7 @@
 ## Догонка
 
 - [W2–W3 catch-up](catchup/w2_w3_catchup.md)
+- [W3 QAM: сессия на 1,5 часа](catchup/w3_qam_1_5h.md)
 
 ## Заметки
 
