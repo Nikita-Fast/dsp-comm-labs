@@ -1,8 +1,8 @@
 # Week 4 — Синхронизация: обнаружение, такт, несущая
 
 **Даты:** 07–13.12.2026  
-**Место в плане:** [dsp-comm-study-plan-2026-2027.md](dsp-comm-study-plan-2026-2027.md), неделя 4  
-**Входной тест и разбор:** [entry_test.md](entry_test.md), [entry_test_analysis.md](entry_test_analysis.md)  
+**Место в плане:** [dsp-comm-study-plan-2026-2027.md](../dsp-comm-study-plan-2026-2027.md), неделя 4  
+**Входной тест и разбор:** [entry_test.md](../tests/entry_test.md), [entry_test_analysis.md](../tests/entry_test_analysis.md)  
 **Бюджет:** 8–10 часов  
 **Главная цель:** собрать приёмник, который сам находит кадр, выбирает момент взятия отсчёта и компенсирует фазу/частоту — при наличии задержки, CFO и шума.
 

@@ -1,8 +1,8 @@
 # Week 1 — Спектр, дискретизация и ДПФ
 
 **Даты:** 16–22.11.2026  
-**Место в плане:** [dsp-comm-study-plan-2026-2027.md](dsp-comm-study-plan-2026-2027.md), неделя 1  
-**Входной тест и разбор:** [entry_test.md](entry_test.md), [entry_test_analysis.md](entry_test_analysis.md)  
+**Место в плане:** [dsp-comm-study-plan-2026-2027.md](../dsp-comm-study-plan-2026-2027.md), неделя 1  
+**Входной тест и разбор:** [entry_test.md](../tests/entry_test.md), [entry_test_analysis.md](../tests/entry_test_analysis.md)  
 **Бюджет:** 8–10 часов  
 **Главная цель:** восстановить формальный фундамент спектрального анализа и проверить его кодом, а не только через `scipy`.
 
@@ -56,7 +56,7 @@
 
 ### 1. Разбор входного теста — 10 мин
 
-Прочитать [entry_test_analysis.md](entry_test_analysis.md). Записать на бумаге два главных пробела:
+Прочитать [entry_test_analysis.md](../tests/entry_test_analysis.md). Записать на бумаге два главных пробела:
 
 - ДПФ/ДВПФ;
 - Витерби (это будет в W5, сейчас не тратить время).
